@@ -34,7 +34,6 @@
     "GeoipHash": "d4ec4c5e5d5a38c1399964ea9fd8c94288426a3b31b483904b67819fc07f4466",
     "GeositeHash": "94e6f902cfa9d4d70ebf3c0138d9cc24175b51885c490cb673ee54f5e1b6ce6f",
     "DirectSites": [
-        "geosite:youtube",
         "geosite:2gis",
         "geosite:category-bank-ru",
         "geosite:category-ai-ru",
@@ -59,6 +58,7 @@
         "geosite:origin"
     ],
     "ProxySites": [
+        "geosite:youtube",
         "geosite:telegram",
         "geosite:discord",
         "geosite:twitter"
